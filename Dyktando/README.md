@@ -41,4 +41,5 @@ This is a pure **.NET Console Application** demonstrating:
 * `int pauseTime = 1000;` (1 second = 1000 milliseconds)
 
 ---
-*Created by [Daniil Zhdanov](https://github.com/d4nilx)*
+*Created by Daniil Zhdanov* 
+*(https://github.com/d4nilx)*
